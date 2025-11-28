@@ -1,0 +1,42 @@
+.drink-container {
+  margin-top: 30px;
+  background: #1e293b;
+  color: white;
+  width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+}
+
+.drink-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.drink-list {
+  list-style: none;
+  padding: 0;
+}
+
+.drink-list li {
+  background: #334155;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+.drink-list li:hover {
+  background: #475569;
+  transform: translateX(5px);
+}
+
+.count {
+  font-weight: bold;
+  color: #38bdf8;
+}
+
